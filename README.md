@@ -12,6 +12,7 @@
 <p align="center">
   <a href="https://github.com/Retourflow"><b>PROFILE</b></a> ·
   <a href="#map"><b>MAP</b></a> ·
+  <a href="#ai"><b>AI</b></a> ·
   <a href="#unity"><b>UNITY</b></a> ·
   <a href="#blender"><b>BLENDER</b></a> ·
   <a href="#ae"><b>AE</b></a>
@@ -26,9 +27,21 @@
 
 | Column | Area | Articles |
 | --- | --- | ---: |
+| [AI](#ai) | Training / Reinforcement Learning / Fine-tuning / LLM | 1 |
 | [UNITY](#unity) | Rendering / UI / NPR / PBR / Materials / Weather / Modeling / Water / Pipeline | 11 |
 | [BLENDER](#blender) | Toon Shading / NPR / Hair Shader / Water Shader | 3 |
 | [AE](#ae) | Motion / Wallpaper | 1 |
+
+---
+
+<a id="ai"></a>
+
+## AI
+
+### Training / Fundamentals
+
+- [AI 到底是怎么训练出来的：从一个"拉不倒"的小人说起](./AI/How-AI-Training-Works-ReflexBody.md)  
+  这篇是我刷到一个"怎么拉都不倒"的网页小人视频以后，一路追问下来整理的。一开始我以为是 AI 直接驱动骨骼，后来看到 Motion Matching 又觉得"好像不难"，读完它的开源代码才理清：这是物理控制，Motion Matching 只负责翻出"该学哪段动作"，真正给 44 个关节出力的是一个训练出来的神经网络。顺着"那训练到底怎么做"继续往下，把训练的本质（猜一次、算误差、拧旋钮、重复）、监督学习 / 强化学习 / 微调的区别、奖励为什么会被钻空子，以及"什么时候才真的需要训练"这架梯子都理顺了，也顺带弄懂了 LoRA 微调和 LLM 的三个训练阶段。
 
 ---
 
@@ -110,6 +123,9 @@
 MIGUMIN-Lab/
 ├── README.md
 ├── assets/
+├── AI/
+│   ├── How-AI-Training-Works-ReflexBody.md
+│   └── images/ai-training/ (13 diagrams)
 ├── Unity/
 │   ├── BlendShape-Stocking-Mesh-Deformation.md
 │   ├── CanvasGroup-Alpha-Rendering.md
